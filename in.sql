@@ -1,0 +1,3 @@
+SELECT * FROM STUDENTS WHERE age IN (
+    19, 20, 21, 22, 23, 24
+)
